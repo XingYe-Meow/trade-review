@@ -1,0 +1,21 @@
+# Local deployment configuration and credentials
+.openai/
+.env
+.env.*
+*.pem
+*.key
+# Personal trade data, wallet exports and local fixtures
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.json
+*.jsonl
+*.sqlite*
+*.db
+*.log
+backups/
+exports/
+node_modules/
+.DS_Store
+Thumbs.db

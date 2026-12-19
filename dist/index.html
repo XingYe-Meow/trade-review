@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="记录交易，查看净盈亏、胜率与盈亏日历，整理自己的交易复盘笔记。">
+  <title>复盘手记 · 交易总览</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="icons.js"></script>
+  <script defer src="data.js"></script>
+  <link rel="stylesheet" href="kline.css">
+  <script defer src="vendor/lightweight-charts.js"></script>
+  <script defer src="hl.js"></script>
+  <link rel="stylesheet" href="wallet.css">
+  <link rel="stylesheet" href="markets.css">
+  <script defer src="watchlist.js"></script>
+  <script defer src="hyper-api.js"></script>
+  <script defer src="wallet.js"></script>
+  <script defer src="markets.js"></script>
+  <script defer src="kline.js"></script>
+  <script defer src="broker.js"></script>
+  <script defer src="import.js"></script>
+  <link rel="stylesheet" href="import.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="#home" class="brand"><img src="logo.svg" width="37" height="37" alt="">复盘手记</a>
+    <nav id="nav" aria-label="主导航"></nav>
+    <div id="account"></div>
+  </div></header>
+  <main class="wrap"></main>
+  <div id="popover" hidden></div>
+  <dialog aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <input type="file" id="restore" accept=".json,application/json" hidden>
+</body>
+</html>
